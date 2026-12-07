@@ -30,11 +30,11 @@ Pasang breakpoint lalu jalankan *Debug*, dan catat hasilnya pada kolom kanan.
 
 | Skenario | Breakpoint | Yang diamati | Hasil |
 |---|---|---|---|
-| Tambah data valid | `DestinasiController.tambah()` | `FormInput`, nilai `parseHarga`, objek hasil `DestinasiFactory.buat` | |
-| Harga "abc" | `ValidasiData.parseHarga` | lompat ke blok `catch` di `jalankan` | |
-| Nama duplikat | `DestinasiManager.pastikanNamaTersedia` | `sudahAda == true` | |
-| Penyimpanan gagal | `DestinasiManager.tambah` (blok catch) | `daftar` kembali ke ukuran semula (rollback) | |
-| Ubah data | `DestinasiManager.ubah` | nilai lama tersimpan sebelum `perbarui` | |
-| Tambah ulasan | `FiturController.kirimUlasan` | rating `null` memicu `DataTidakValidException` | |
-| Rekomendasi | `RekomendasiWisata.rekomendasikan` | urutan hasil menurut rating | |
-| Muat data saat start | `DestinasiManager.muatDataAwal` | cabang `Optional` ada / kosong / exception | |
+| Tambah data valid | `DestinasiController.tambah()` | `FormInput`, nilai `parseHarga`, objek hasil `DestinasiFactory.buat` |✅|
+| Harga "abc" | `ValidasiData.parseHarga` | lompat ke blok `catch` di `jalankan` |✅|
+| Nama duplikat | `DestinasiManager.pastikanNamaTersedia` | `sudahAda == true` |✅ |
+| Penyimpanan gagal | `DestinasiManager.tambah` (blok catch) | `daftar` kembali ke ukuran semula (rollback) |✅ |
+| Ubah data | `DestinasiManager.ubah` | nilai lama tersimpan sebelum `perbarui` |✅ |
+| Tambah ulasan | `FiturController.kirimUlasan` | rating `null` memicu `DataTidakValidException` |✅|
+| Rekomendasi | `RekomendasiWisata.rekomendasikan` | urutan hasil menurut rating |✅ |
+| Muat data saat start | `DestinasiManager.muatDataAwal` | cabang `Optional` ada / kosong / exception |✅ |
