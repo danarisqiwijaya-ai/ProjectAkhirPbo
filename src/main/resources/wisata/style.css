@@ -1,0 +1,209 @@
+/* Tema modern & profesional: sidebar gelap, kartu putih, aksen indigo */
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+.app-root { -fx-background-color: #f3f4f9; }
+.muted { -fx-text-fill: #6b7280; }
+
+/* ===== Sidebar & navigasi ===== */
+.sidebar { -fx-background-color: #111827; -fx-padding: 28 18 22 18; }
+.brand-title { -fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: white; -fx-padding: 0 0 0 8; }
+.brand-subtitle { -fx-font-size: 12px; -fx-text-fill: #9ca3af; -fx-padding: 0 0 0 8; }
+.brand-footer { -fx-font-size: 11px; -fx-text-fill: #6b7280; -fx-wrap-text: true; -fx-padding: 0 0 0 8; }
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #9ca3af;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 12 16 12 16;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+}
+.nav-button:hover { -fx-background-color: #1f2937; -fx-text-fill: white; }
+.nav-button:selected { -fx-background-color: #4f46e5; -fx-text-fill: white; }
+
+/* ===== Judul halaman ===== */
+.page-title { -fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #111827; }
+.page-subtitle { -fx-font-size: 13px; -fx-text-fill: #6b7280; }
+
+/* ===== Kartu ===== */
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-effect: dropshadow(gaussian, rgba(17,24,39,0.08), 18, 0, 0, 4);
+}
+.card-title { -fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #111827; }
+
+/* ===== Statistik dashboard ===== */
+.stat-value { -fx-font-size: 28px; -fx-font-weight: bold; }
+.stat-caption { -fx-font-size: 12px; -fx-text-fill: #6b7280; }
+.nilai-indigo { -fx-text-fill: #4f46e5; }
+.nilai-biru { -fx-text-fill: #0284c7; }
+.nilai-hijau { -fx-text-fill: #16a34a; }
+.nilai-pink { -fx-text-fill: #db2777; }
+.nilai-kuning { -fx-text-fill: #d97706; }
+.nilai-ungu { -fx-text-fill: #7c3aed; }
+.bar-track { -fx-background-color: #eef0f7; -fx-background-radius: 6; }
+.bar-fill { -fx-background-radius: 6; }
+.bar-alam { -fx-background-color: #22c55e; }
+.bar-budaya { -fx-background-color: #f59e0b; }
+.bar-rekreasi { -fx-background-color: #ec4899; }
+.rank {
+    -fx-background-color: #eef2ff;
+    -fx-text-fill: #4338ca;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20;
+    -fx-padding: 6 0 6 0;
+}
+
+/* ===== Input ===== */
+.text-field, .text-area, .combo-box-base {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: #d9deea;
+    -fx-border-radius: 10;
+    -fx-text-fill: #111827;
+}
+.text-field { -fx-padding: 8 12 8 12; }
+.combo-box-base { -fx-padding: 2 4 2 4; }
+.text-area .content { -fx-background-color: white; -fx-background-radius: 10; }
+.text-field:focused, .text-area:focused, .combo-box-base:focused { -fx-border-color: #4f46e5; }
+.form-label { -fx-font-size: 12px; -fx-font-weight: bold; -fx-text-fill: #4b5563; }
+.check-box { -fx-text-fill: #374151; }
+.check-box:selected .mark { -fx-background-color: white; }
+.check-box:selected .box { -fx-background-color: #4f46e5; -fx-border-color: #4f46e5; }
+
+/* ===== Chip filter ===== */
+.chip {
+    -fx-background-color: #eef0f7;
+    -fx-text-fill: #4b5563;
+    -fx-background-radius: 20;
+    -fx-padding: 6 16 6 16;
+    -fx-cursor: hand;
+}
+.chip:hover { -fx-background-color: #e0e4f3; }
+.chip:selected { -fx-background-color: #4f46e5; -fx-text-fill: white; }
+
+/* ===== Tombol ===== */
+.app-button {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-padding: 9 16 9 16;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+.btn-primary { -fx-background-color: #4f46e5; -fx-text-fill: white; }
+.btn-primary:hover { -fx-background-color: #4338ca; }
+.btn-secondary { -fx-background-color: #eef2ff; -fx-text-fill: #4338ca; }
+.btn-secondary:hover { -fx-background-color: #e0e7ff; }
+.btn-danger { -fx-background-color: #fee2e2; -fx-text-fill: #b91c1c; }
+.btn-danger:hover { -fx-background-color: #fecaca; }
+.btn-ghost { -fx-background-color: transparent; -fx-text-fill: #6b7280; -fx-border-color: #d9deea; }
+.btn-ghost:hover { -fx-background-color: #f3f4f9; }
+.btn-favorit-aktif { -fx-background-color: #fef3c7; -fx-text-fill: #b45309; }
+.btn-favorit-aktif:hover { -fx-background-color: #fde68a; }
+
+/* ===== Tabel ===== */
+.table-view {
+    -fx-background-color: white;
+    -fx-background-insets: 0;
+    -fx-background-radius: 12;
+    -fx-border-color: #eceef5;
+    -fx-border-radius: 12;
+    -fx-padding: 0;
+}
+.table-view .column-header-background { -fx-background-radius: 12 12 0 0; }
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: #f8f9fc;
+    -fx-size: 40;
+    -fx-border-color: transparent transparent #eceef5 transparent;
+}
+.table-view .column-header .label { -fx-text-fill: #6b7280; -fx-font-weight: bold; -fx-alignment: CENTER_LEFT; }
+.table-row-cell { -fx-background-color: white; -fx-cell-size: 44; -fx-border-color: transparent transparent #f1f2f7 transparent; }
+.table-row-cell:odd { -fx-background-color: white; }
+.table-row-cell:hover { -fx-background-color: #f5f6ff; }
+.table-row-cell:filled:selected, .table-row-cell:filled:selected:hover { -fx-background-color: #eef2ff; }
+.table-cell { -fx-padding: 0 10 0 10; -fx-alignment: CENTER_LEFT; -fx-text-fill: #1f2937; -fx-border-color: transparent; }
+.table-row-cell:filled:selected .table-cell { -fx-text-fill: #1f2937; }
+
+/* ===== Tab ===== */
+.tab-pane > .tab-header-area { -fx-padding: 6 12 0 12; }
+.tab-pane > .tab-header-area > .headers-region > .tab {
+    -fx-background-color: transparent;
+    -fx-background-radius: 0;
+    -fx-background-insets: 0;
+    -fx-padding: 8 14 8 14;
+    -fx-border-color: transparent transparent #e5e7eb transparent;
+    -fx-border-width: 0 0 2 0;
+}
+.tab-pane > .tab-header-area > .headers-region > .tab:selected {
+    -fx-border-color: transparent transparent #4f46e5 transparent;
+}
+.tab-pane > .tab-header-area > .headers-region > .tab .tab-label { -fx-text-fill: #6b7280; -fx-font-weight: bold; }
+.tab-pane > .tab-header-area > .headers-region > .tab:selected .tab-label { -fx-text-fill: #4f46e5; }
+.tab-pane > .tab-header-area > .tab-header-background { -fx-background-color: transparent; }
+.tab-pane { -fx-background-color: transparent; }
+.tab-pane > .tab-content-area { -fx-background-color: transparent; }
+
+/* ===== Daftar rekomendasi ===== */
+.list-view { -fx-background-color: transparent; -fx-padding: 0; }
+.list-view .list-cell, .list-view .list-cell:odd, .list-view .list-cell:even {
+    -fx-background-color: transparent;
+    -fx-padding: 5 0 5 0;
+}
+.list-view .list-cell:filled:selected, .list-view .list-cell:filled:selected:focused { -fx-background-color: transparent; }
+.destinasi-card {
+    -fx-background-color: #f9fafb;
+    -fx-background-radius: 12;
+    -fx-border-color: #eceef5;
+    -fx-border-radius: 12;
+    -fx-padding: 12 16 12 16;
+}
+.list-cell:filled:hover .destinasi-card { -fx-background-color: white; -fx-border-color: #c7d2fe; }
+.kartu-nama { -fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #111827; }
+.kartu-lokasi { -fx-text-fill: #6b7280; }
+.kartu-harga { -fx-font-weight: bold; -fx-text-fill: #4f46e5; }
+.kartu-rating { -fx-text-fill: #d97706; -fx-font-weight: bold; }
+.favorit-bintang { -fx-text-fill: #f59e0b; -fx-font-size: 15px; }
+
+/* ===== Badge kategori ===== */
+.badge { -fx-padding: 3 10 3 10; -fx-background-radius: 12; -fx-font-size: 11px; -fx-font-weight: bold; }
+.badge-alam { -fx-background-color: #dcfce7; -fx-text-fill: #15803d; }
+.badge-budaya { -fx-background-color: #fef3c7; -fx-text-fill: #b45309; }
+.badge-rekreasi { -fx-background-color: #fce7f3; -fx-text-fill: #be185d; }
+
+/* ===== Detail & ulasan ===== */
+.detail-nama { -fx-font-size: 21px; -fx-font-weight: bold; -fx-text-fill: #111827; }
+.detail-rating { -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #d97706; }
+.detail-harga { -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #4f46e5; }
+.detail-kunci { -fx-font-size: 11px; -fx-font-weight: bold; -fx-text-fill: #9ca3af; }
+.detail-nilai { -fx-font-size: 13px; -fx-text-fill: #1f2937; }
+.ulasan-item { -fx-background-color: #f9fafb; -fx-background-radius: 10; -fx-padding: 10 12 10 12; }
+.ulasan-penulis { -fx-font-weight: bold; -fx-text-fill: #111827; }
+.ulasan-bintang { -fx-text-fill: #f59e0b; }
+.separator .line { -fx-border-color: #eceef5; }
+
+/* ===== Scroll ===== */
+.transparent-scroll, .transparent-scroll > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+.scroll-bar:vertical { -fx-background-color: transparent; -fx-pref-width: 10; }
+.scroll-bar:vertical .track { -fx-background-color: transparent; -fx-border-color: transparent; }
+.scroll-bar:vertical .thumb { -fx-background-color: #cbd5e1; -fx-background-radius: 6; }
+.scroll-bar .increment-button, .scroll-bar .decrement-button { -fx-padding: 0; -fx-pref-height: 0; -fx-max-height: 0; }
+.scroll-bar .increment-arrow, .scroll-bar .decrement-arrow { -fx-padding: 0; }
+
+/* ===== Dialog ===== */
+.dialog-pane { -fx-background-color: white; }
+.dialog-pane .button {
+    -fx-background-color: #4f46e5;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-padding: 7 18 7 18;
+    -fx-cursor: hand;
+}
